@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gfi-finder"
+version = "1.0.0"
+description = "Find small, easy good-first-issues in active, under-the-radar GitHub repos. No AI, no dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "eitan-campbell" }]
+keywords = ["github", "good-first-issue", "open-source", "contributing", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/eitan-campbell/gfi-finder"
+
+[project.scripts]
+gfi-finder = "gfi_finder:main"
+
+[tool.setuptools]
+py-modules = ["gfi_finder"]
